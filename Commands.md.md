@@ -1,0 +1,138 @@
+# Commands
+
+  - eco:
+    - description: Economy admin command
+    - usage: /eco <give|take|set|reset> <player> [amount]
+    - permission: everything.eco
+  - stats:
+    - description: View player statistics
+    - usage: /stats [player]
+    - aliases: [statistics]
+    - permission: everything.stats
+    - permission-message: You do not have permission to view your stats.
+  - maintenance:
+    - description: Toggle maintenance mode.
+    - usage: /maintenance [on|off]
+    - permission: everything.maintenance
+    - permission-message: You do not have permission to toggle maintenance mode.
+  - god:
+    - description: Toggles god mode for self or others.
+    - usage: |
+      - /god
+      - /god [player]
+    - permission: everything.god
+    - permission-message: You do not have permission to use god mode.
+  - report:
+    - description: Report a player or view pending reports (staff).
+    - usage: |
+      - /report <player> <reason>
+      - /report
+    - permission: everything.report
+    - permission-message: You do not have permission to report players.
+  - sethome:
+    - description: Set your home location
+    - usage: /sethome
+    - permission: everything.home.set
+    - permission-message: You do not have permission to set your home.
+  - home:
+    - description: Teleport to your home location
+    - usage: /home
+    - permission: everything.home
+    - permission-message: You do not have permission to teleport to your home.
+  - everything:
+    - description: plugin main command
+    - usage: |
+      - /everything
+      - /everything reload
+      - /everything help
+      - /everything checkupdate
+      - /everything <subcommand>
+    - permission: everything.everything
+    - permission-message: You do not have permission to use the main command.
+  - namecolor:
+    - description: Change your display name color.
+    - usage: /namecolor <color>
+    - permission: everything.namecolor
+    - permission-message: You do not have permission to change your name color.
+  - gmc:
+    - description: Sets gamemode to Creative.
+    - usage: /gmc [player]
+    - aliases: [creative]
+    - permission: everything.gamemode.creative
+    - permission-message: You don't have permission for Creative mode.
+  - gms:
+    - description: Sets gamemode to Survival.
+    - usage: /gms [player]
+    - aliases: [survival]
+    - permission: everything.gamemode.survival
+    - permission-message: You don't have permission for Survival mode.
+  - gmsp:
+    - description: Sets gamemode to Spectator.
+    - usage: /gmsp [player]
+    - aliases: [spectator]
+    - permission: everything.gamemode.spectator
+    - permission-message: You don't have permission for Spectator mode.
+  - gma:
+    - description: Sets gamemode to Adventure.
+    - usage: /gma [player]
+    - aliases: [adventure]
+    - permission: everything.gamemode.adventure
+    - permission-message: You don't have permission for Adventure mode.
+  - setspawn:
+    - description: Set the spawn point.
+    - usage: /setspawn
+    - permission: everything.spawn.set
+    - permission-message: You do not have permission to set the spawn point.
+  - spawn:
+    - description: Teleport to the spawn point.
+    - usage: /spawn
+    - permission: everything.spawn
+    - permission-message: You do not have permission to teleport to spawn.
+  - msg:
+    - description: Send a private message to a player
+    - usage: /msg <player> <message>
+    - aliases: [tell, w, whisper]
+    - permission: everything.msg
+  - reply:
+    - description: Reply to the last received message
+    - usage: /reply <message>
+    - aliases: [r]
+    - permission: everything.reply
+  - balance:
+    - description: Check your balance
+    - usage: /balance
+    - aliases: [bal, money]
+    - permission: everything.balance
+  - pay:
+    - description: Pay another player
+    - usage: /pay <player> <amount>
+    - permission: everything.pay
+  - kill:
+    - description: Kill a player or entity (supports selectors)
+    - usage: /kill [player|@selector]
+    - aliases: [suicide, everythingkill]
+    - permission: everything.kill
+  - warp:
+    - description: Teleport to or manage warps.
+    - usage: /warp [set|delete|list] <name>
+    - permission: everything.warp
+  - tp:
+    - description: Teleport to another player
+    - usage: /tp <player>
+    - permission: everything.teleport
+    - permission-message: You do not have permission to teleport.
+  - tpa:
+    - description: Request to teleport to another player
+    - usage: /tpa <player>
+    - permission: everything.tpa
+    - permission-message: You do not have permission to use tpa.
+  - tpaccept:
+    - description: Accept a teleport request
+    - usage: /tpaccept
+    - permission: everything.tpaccept
+    - permission-message: You do not have permission to accept tpa requests.
+  - tpdeny:
+    - description: Deny a teleport request
+    - usage: /tpdeny
+    - permission: everything.tpdeny
+    - permission-message: You do not have permission to deny tpa requests.
