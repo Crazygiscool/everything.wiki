@@ -1,7 +1,7 @@
 # Everything Plugin
 
 ## 📘 Overview
-- [Home](Home.md)
+- [Home](https://github.com/Crazygiscool/everything/wiki)
 - [Installation](Installation.md)
 - [Configuration](Configuration.md)
 
