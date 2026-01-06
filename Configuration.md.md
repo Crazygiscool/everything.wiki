@@ -1,0 +1,3 @@
+# Configuration Guide
+
+I mean, its pretty simple to configurate for now, just configure it out...
