@@ -11,8 +11,5 @@
 ## 🐞 Troubleshooting
 - [Troubleshooting](Troubleshooting.md)
 
-## 🚀 Roadmap
-- [Roadmap](Roadmap.md)
-
 ## 🤝 Contributing
-- [Contribution Guide](CONTRIBUTION.md)
+- [Contribution Guide](CONTRIBUTING.md)
