@@ -5,10 +5,6 @@
 - [Installation](Installation.md)
 - [Configuration](Configuration.md)
 
-## 🧭 Help System
-- [Help GUI](Help-GUI.md)
-- [help.yml Reference](Configuration.md#helpyml)
-
 ## 🛠 Commands
 - [Commands](Commands.md)
 
